@@ -1,7 +1,7 @@
 {
   "name": "tokyocharterbus",
-  "version": "1.0.0",
-  "description": "Tokyo Charter Bus: charter coaches, minibuses and private cars with driver in and from Tokyo. Vehicle options, areas served, fare structure and written quote requests.",
+  "version": "1.0.1",
+  "description": "Tokyo Charter Bus: charter coaches, minibuses and private cars with driver in and from Tokyo. Vehicle options, areas served, fare structure and a pre-filled quote form link. Read-only.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "tokyocharterbus": {

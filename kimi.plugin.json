@@ -1,7 +1,7 @@
 {
   "name": "tokyocharterbus",
-  "version": "1.0.0",
-  "description": "Tokyo Charter Bus: charter coaches, minibuses and private cars with driver in and from Tokyo. Vehicle options, areas served, fare structure and written quote requests.",
+  "version": "1.0.1",
+  "description": "Tokyo Charter Bus: charter coaches, minibuses and private cars with driver in and from Tokyo. Vehicle options, areas served, fare structure and a pre-filled quote form link. Read-only.",
   "keywords": [
     "charter-bus",
     "coach-hire",
@@ -20,7 +20,7 @@
   "interface": {
     "displayName": "Tokyo Charter Bus",
     "shortDescription": "Charter coaches and minibuses with driver in and from Tokyo",
-    "longDescription": "Connects to the public Tokyo Charter Bus MCP server (https://tokyocharterbus.com/mcp). Lists vehicle options, served areas and the fare structure, and can send a quote request to staff after the user confirms the details and agrees to the privacy policy. A quote request is never a booking; staff reply with a written quotation.",
+    "longDescription": "Connects to the public Tokyo Charter Bus MCP server (https://tokyocharterbus.com/mcp). Lists vehicle options, served areas and the fare structure, and returns a pre-filled link to the website quote form. The user reviews and submits the form on tokyocharterbus.com; the server never sends a request, reads an existing quote or reserves a vehicle.",
     "developerName": "Tokyo Charter Bus",
     "websiteURL": "https://tokyocharterbus.com"
   },

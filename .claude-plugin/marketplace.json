@@ -8,7 +8,7 @@
     {
       "name": "tokyocharterbus",
       "source": "./",
-      "description": "Tokyo Charter Bus: charter coaches, minibuses and private cars with driver in and from Tokyo. Vehicle options, areas served, fare structure and written quote requests."
+      "description": "Tokyo Charter Bus: charter coaches, minibuses and private cars with driver in and from Tokyo. Vehicle options, areas served, fare structure and a pre-filled quote form link. Read-only."
     }
   ]
 }
