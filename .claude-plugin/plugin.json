@@ -1,0 +1,15 @@
+{
+  "name": "narita-charter-bus",
+  "displayName": "Narita Charter Bus",
+  "description": "Plan private group transfers at Narita Airport, compare vehicles and luggage options, find boarding points and prepare a quote form.",
+  "version": "1.0.0",
+  "author": {
+    "name": "博瑞商事株式会社",
+    "url": "https://naritacharterbus.com/en/about/"
+  },
+  "homepage": "https://naritacharterbus.com/en/",
+  "icon": "./assets/narita.png",
+  "supportUrl": "https://naritacharterbus.com/en/contact/",
+  "privacyPolicyUrl": "https://naritacharterbus.com/en/privacy/",
+  "keywords": ["narita", "airport-transfer", "charter-bus", "japan", "group-travel"]
+}

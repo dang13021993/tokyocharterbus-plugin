@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "narita-charter-bus": {
+      "type": "http",
+      "url": "https://naritacharterbus.com/mcp"
+    }
+  }
+}
